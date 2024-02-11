@@ -1,6 +1,8 @@
 import json
 import pandas as pd
 
+import utils.transport
+import utils.session
 # Load the JSON data from the provided file
 file_path = 'data.json'
 with open(file_path, 'r') as file:
